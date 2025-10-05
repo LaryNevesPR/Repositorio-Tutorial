@@ -1,0 +1,11 @@
+Esta lista reúne as assinaturas digitais de todos que acompanharam o tutorial, realizaram as modificações necessárias no arquivo e enviaram suas contribuições para o repositório de exemplo.
+
+Para finalizar seu aprendizado, assine abaixo utilizando seu usuário do Git e envie a alteração em seu repositório. Em seguida, abra um Pull Request para compartilhar sua contribuição.
+
+
+Assinaturas:
+- LaryALagosta
+-
+-
+-
+-

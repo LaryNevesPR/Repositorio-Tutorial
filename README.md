@@ -1,2 +1,2 @@
-# Reposit-rio-Tutorial
+# Repositorio-Tutorial
 Um repositório para um tutorial legal.
